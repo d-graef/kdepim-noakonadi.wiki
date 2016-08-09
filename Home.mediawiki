@@ -1,0 +1,11 @@
+Welcome to the KNode wiki.
+
+KNode is no longer maintained by KDE:
+
+http://www.aegiap.eu/kdeblog/2015/08/kdepim-5-0/
+
+I've build KNode (based on KDE-PIM 4.4.11) successfull on Fedora 24 with gcc6.
+
+Source is in the branch "knode".
+
+I will try to port it to Qt4 with the tool qt3to4 if possible. KNode still has some KDE3 API calls.
