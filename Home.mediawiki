@@ -8,4 +8,4 @@ I've build KNode (based on KDE-PIM 4.4.11) successfull on Fedora 24 with gcc6.
 
 Source is in the branch "knode".
 
-I will try to port it to Qt4 with the tool qt3to4 if possible. KNode still has some KDE3 API calls.
+I will try to port it to Qt4 if time permits. KNode still has some KDE3 API calls.
